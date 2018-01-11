@@ -1,16 +1,16 @@
-- [Introduction]
-- Installation
-- What is Tuex?
-  - Why is it different from Vuex
+- [Introduction](https://github.com/Raiondesu/Tuex/wiki/Introduction)
+- [Installation](https://github.com/Raiondesu/Tuex/wiki/Installation)
+- [What is Tuex?](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex)
+  - [Differences from Vuex](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex#Differences-from-Vuex)
 - [Getting Started](https://github.com/Raiondesu/Tuex/wiki/Getting-Started)
-- Core Concepts
-  - Values (State)
-  - Getters
-  - Setters (Mutations)
-  - Methods (Actions)
-  - Nested objects (Modules)
-- Application Structure
-- Plugins
-- Strict Mode
-- Testing
-- API Reference
+- [Core Concepts](https://github.com/Raiondesu/Tuex/wiki/Core-Concepts)
+  - [Values (State)](https://github.com/Raiondesu/Tuex/wiki/Values)
+  - [Getters](https://github.com/Raiondesu/Tuex/wiki/Getters)
+  - [Setters (Mutations)](https://github.com/Raiondesu/Tuex/wiki/Setters)
+  - [Methods (Actions)](https://github.com/Raiondesu/Tuex/wiki/Actions)
+  - [Nested objects (Modules)](https://github.com/Raiondesu/Tuex/wiki/Nested-objects)
+- [Application Structure](https://github.com/Raiondesu/Tuex/wiki/Application-Structure)
+- [Plugins](https://github.com/Raiondesu/Tuex/wiki/Plugins)
+- [Strict Mode](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode)
+- [Testing](https://github.com/Raiondesu/Tuex/wiki/Testing)
+- [API Reference](https://github.com/Raiondesu/Tuex/wiki/API)
