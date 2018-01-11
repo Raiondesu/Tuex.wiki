@@ -1,1 +1,1 @@
-> © 2018 Alexey "Raiondesu" Iskhakov
+> © 2018 Alexey "Raiondesu"
