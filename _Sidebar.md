@@ -1,0 +1,16 @@
+- [Introduction]
+- Installation
+- What is Tuex?
+  - Why is it different from Vuex
+- Getting Started
+- Core Concepts
+  - Values (State)
+  - Getters
+  - Setters (Mutations)
+  - Methods (Actions)
+  - Nested objects (Modules)
+- Application Structure
+- Plugins
+- Strict Mode
+- Testing
+- API Reference
