@@ -1,4 +1,3 @@
-- [Introduction](https://github.com/Raiondesu/Tuex/wiki/Introduction)
 - [Installation](https://github.com/Raiondesu/Tuex/wiki/Installation)
 - [What is Tuex?](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex)
   - [Differences from Vuex](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex#Differences-from-Vuex)
