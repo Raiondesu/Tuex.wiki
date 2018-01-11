@@ -6,4 +6,4 @@ It proves useful mostly for middle-scaled or growing apps, when the `global even
 
 ["What is Vuex?"](https://vuex.vuejs.org/en/intro.html)
 
-# Differences from Vuex
+## Differences from Vuex
