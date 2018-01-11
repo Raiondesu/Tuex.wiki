@@ -14,4 +14,4 @@ The main goal of Tuex is to make state-management less complex for small-scale a
 It proves useful mostly for middle-scaled or growing apps, when the `global event bus` starts to feel restricting.
 
 ### ES versions
-Tuex is written in typescript, but is also distributed for  commonjs es5, browser es5, es6 & esnext.
+Tuex is written in TypeScript, but is also distributed for  commonjs es5, browser es5, es6 & esnext.
