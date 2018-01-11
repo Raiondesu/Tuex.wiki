@@ -2,7 +2,7 @@
 - Installation
 - What is Tuex?
   - Why is it different from Vuex
-- Getting Started
+- [Getting Started](https://github.com/Raiondesu/Tuex/wiki/Getting-Started)
 - Core Concepts
   - Values (State)
   - Getters
