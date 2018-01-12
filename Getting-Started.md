@@ -25,6 +25,17 @@ const tuex = new Tuex.Store({
     this.num++;
   }
 });
+
+// OR
+
+const tuex = new Tuex.Store(class {
+  constructor() {
+     this.num = 0;
+  }
+  increment() {
+    this.num++;
+  }
+});
 ```
 
 It's that simple!
