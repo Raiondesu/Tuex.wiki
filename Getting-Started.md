@@ -3,7 +3,7 @@
 > 2. You cannot directly mutate the store's state. The only way to change a store's state is by explicitly committing mutations. This ensures every state change leaves a track-able record, and enables tooling that helps us better understand our applications.
 > #### Vuex documentation
 
-Same thing is with **Tuex**. Except that it's possible to choose which store actions leave records and which do not.
+Same thing is with **Tuex**. Except that you can (and you should) mutate the state directly. It's also possible to choose which store actions leave records and which do not.
 This is especially useful when things in need of tracking are outside of the setters (mutation handlers).
 The Vuex-like store behaviour is easily simulated within Tuex with the help of the **[strict](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode)** flag.
 
