@@ -3,7 +3,7 @@ It takes heavy inspiration from the Flux pattern (especially Vuex), but has some
 
 ["What is Vuex?"](https://vuex.vuejs.org/en/intro.html)
 
-## Differences from Vuex
+## Differences from Vuex (and when to use it)
 
 Vuex is very restrictive when it comes to data management. Sometimes to such an extent that it forces to write the most of the store code as a redundant mess.
 
@@ -13,6 +13,11 @@ So when it comes to small or medium-scaled apps, there are very few options.
 Tuex fills this small-medium-to-pre-large SPAs gap.
 
 The main goal of Tuex is to make state-management less complex for small-scale apps, while keeping the flexibility and scalability of Vuex.
+
+With respect to a typical Flux pattern, Tuex's main difference is that it makes state structure less organized and less restricted:
+
+![](/TuexDiagram.png)
+
 It proves useful mostly for middle-scaled or growing apps or when both Vuex and the `global event bus` feel restricting.
 
 Tuex is a response to a quote of Dan Abramov, the author of Redux:
