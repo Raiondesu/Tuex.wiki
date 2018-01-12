@@ -16,7 +16,7 @@ The main goal of Tuex is to make state-management less complex for small-scale a
 
 With respect to a typical Flux pattern, Tuex's main difference is that it makes state structure less organized and less restricted:
 
-![](/TuexDiagram.png)
+![](https://github.com/Raiondesu/Tuex/raw/master/TuexDiagram.png)
 
 It proves useful mostly for middle-scaled or growing apps or when both Vuex and the `global event bus` feel restricting.
 
