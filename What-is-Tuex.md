@@ -1,5 +1,5 @@
 **Tuex** is a centralized state management library for Vue.js.
-It takes heavy inspiration from the Flux pattern, but has some crucial differences.
+It takes heavy inspiration from the Flux pattern (especially Vuex), but has some crucial differences.
 
 ["What is Vuex?"](https://vuex.vuejs.org/en/intro.html)
 
