@@ -1,9 +1,22 @@
 **Tuex** is a centralized state management library for Vue.js.
-It takes heavy inspiration from the Redux/Vuex pattern, but has some crucial differences.
-
-The main goal of Tuex is to make state-management less complex for small-scale apps, while keeping the flexibility and scalability of Vuex.
-It proves useful mostly for middle-scaled or growing apps, when the `global event bus` starts to feel restricting.
+It takes heavy inspiration from the Flux pattern, but has some crucial differences.
 
 ["What is Vuex?"](https://vuex.vuejs.org/en/intro.html)
 
 ## Differences from Vuex
+
+Vuex is very restrictive when it comes to data management. Sometimes to such an extent that it forces to write the most of the store code as a redundant mess.
+
+Such a strict approach to a data-management architecture is useful in the case of a very large app to avoid unexpected or unpredictable changes.
+So when it comes to small or medium-scaled apps, there are very few options.
+
+Tuex fills this small-medium-to-pre-large SPAs
+
+The main goal of Tuex is to make state-management less complex for small-scale apps, while keeping the flexibility and scalability of Vuex.
+It proves useful mostly for middle-scaled or growing apps or when both Vuex and the `global event bus` feel restricting.
+
+Tuex is a response to a quote of Dan Abramov, the author of Redux:
+
+> Flux libraries are like glasses: you’ll know when you need them.
+
+It is what you get, when glasses are not a good fit.
