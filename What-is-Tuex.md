@@ -14,7 +14,7 @@ Tuex fills this small-medium-to-pre-large SPAs gap.
 
 The main goal of Tuex is to make state-management less complex for small-scale apps, while keeping the flexibility and scalability of Vuex.
 
-With respect to a typical Flux pattern, Tuex's main difference is that it makes state structure less organized and less restricted:
+With respect to a typical Flux pattern, Tuex's main difference is that it makes state structure a bit less organized and much less restricted:
 
 ![](https://github.com/Raiondesu/Tuex/raw/master/TuexDiagram.png)
 
