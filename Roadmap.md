@@ -1,5 +1,3 @@
-- 0.3.11
-  - Replacing context for getters and setters
 - 0.4.0
   - Full Wiki Documentation
   - Refactoring
