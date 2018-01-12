@@ -14,3 +14,5 @@
 - [Strict Mode](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode)
 - [Testing](https://github.com/Raiondesu/Tuex/wiki/Testing)
 - [API Reference](https://github.com/Raiondesu/Tuex/wiki/API)
+
+- [Roadmap](https://github.com/Raiondesu/Tuex/wiki/Roadmap)
