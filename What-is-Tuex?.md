@@ -10,7 +10,7 @@ Vuex is very restrictive when it comes to data management. Sometimes to such an 
 Such a strict approach to a data-management architecture, though, is useful in the case of a very large app to avoid unexpected or unpredictable changes.
 So when it comes to small or medium-scaled apps, there are very few options.
 
-Tuex fills this small-medium-to-pre-large SPAs gap.
+Tuex fills this medium-to-pre-large SPAs gap.
 
 The main goal of Tuex is to make state-management less complex for small-scale apps, while keeping the flexibility and scalability of Vuex.
 
