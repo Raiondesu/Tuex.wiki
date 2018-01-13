@@ -11,6 +11,19 @@ If more than one component needs to make use of this, we have to either duplicat
 
 Tuex allows to define getters in the store. These are like computed properties, but for the store.
 
+## A Native JavaScript Concept
+
+Getters are already a part of modern JS:
+```js
+const obj = {
+  get foo() {
+    return 'bar';
+  }
+}
+```
+They are mostly used as computed properties of JS-objects or for private properties incapsulation.
+This is the concept any JS developer is already familiar with.
+
 ## Tuex-Enhanced Getters
 
 As it was with [values](https://github.com/Raiondesu/Tuex/wiki/Values), getters in Tuex are plain JavaScript getters, that can reference their context as `this`:
