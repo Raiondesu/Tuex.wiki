@@ -25,13 +25,8 @@ yarn add tuex
 
 ***
 
-When used with a module system, you must explicitly install Tuex via Vue.use():
+You must explicitly install Tuex via Vue.use() before utilizing it:
 
 ```js
-import Vue from 'vue'
-import Tuex from 'tuex'
-
 Vue.use(Tuex);
 ```
-
-You don't need to do this when using global script tags.
