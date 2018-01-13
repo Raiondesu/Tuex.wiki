@@ -32,7 +32,7 @@ But if we consider the real potential of such a scheme with all of the benefits 
 
 And nobody will blame you. Inheritance, factories, builders, singletons... anything! Anything is possible and 100% correct inside of this giant blue rectangle.
 
-Such an approach proves useful mostly for middle-scaled or growing apps or when both Vuex and the `global event bus` feel restricting.
+Such an approach proves useful mostly for middle-scaled or growing apps or when both Vuex and `global event bus` feel restricting.
 
 Tuex is a response to a quote of Dan Abramov, the author of Redux:
 
