@@ -122,3 +122,8 @@ const Counter = {
   }
 }
 ```
+
+## Enforcing Flux pattern
+
+The flux approach to disallow any modification of store's values can be simulated by the use of the [**strict**](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode) flag.
+Enabling it disallows the changes of store's values, forcing to make them through [setters](https://github.com/Raiondesu/Tuex/wiki/Setters) (mutations).
