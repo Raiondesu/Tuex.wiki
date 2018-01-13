@@ -33,7 +33,7 @@ console.log(tuex.store.doneTodos);
 
 Tuex still keeps track of everything happening inside of the getter and of the getter itself.
 
-In the above example, when console.log is executed, Tuex gets notified that the **getter** `doneTodos` was accessed and that the **value** `num` was accessed right after.
+In the above example, when `console.log` is executed, Tuex gets notified that the **getter** `doneTodos` was accessed and that the **value** `num` was accessed right after.
 This gives Tuex the semantic context of a getter, which can help to keep track of the store in the long run.
 
 So, let's rewrite our first example using the `doneTodos` getter we wrote earlier:
