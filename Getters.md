@@ -20,6 +20,8 @@ const obj = {
     return 'bar';
   }
 }
+
+console.log(obj.foo); // => 'bar'
 ```
 They are mostly used as computed properties of JS-objects or for private properties incapsulation.
 This is the concept any JS developer is already familiar with.
