@@ -80,7 +80,7 @@ const tuex = new Tuex.Store({
 
 > The following text contains examples and text from Vuex documentation
 
-So how do we display state inside the store in our Vue components? Since Tuex stores are reactive, the simplest way to "retrieve" state from it is simply returning some store state from within a [computed property](https://vuejs.org/guide/computed.html):
+So how do we display state inside the store in our Vue components? Since Tuex stores are reactive, the simplest way to "retrieve" value from it is simply returning some store value from within a [computed property](https://vuejs.org/guide/computed.html):
 ```js
 // let's create a Counter component
 const Counter = {
