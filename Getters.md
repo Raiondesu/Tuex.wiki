@@ -1,0 +1,47 @@
+Sometimes one may need to compute some value based on other store values, for example - filtering an array:
+
+```js
+computed: {
+  doneTodosCount () {
+    return this.$store.todos.filter(todo => todo.done).length
+  }
+}
+```
+If more than one component needs to make use of this, we have to either duplicate the function, or extract it into a shared module and import it in multiple places - both cases are less than ideal.
+
+Tuex allows to define getters (without quotes) in the store. These are like computed properties, but for the store.
+
+As it was with [values](https://github.com/Raiondesu/Tuex/wiki/Values), getters in Tuex are plain JavaScript getters, that can reference their context-object as `this`:
+
+```js
+const tuex = new Tuex.Store({
+  todos: [
+    { id: 1, text: '...', done: true },
+    { id: 2, text: '...', done: false }
+  ],
+
+  get doneTodos() {
+    return this.todos.filter(todo => todo.done)
+  }
+})
+
+console.log(tuex.store.doneTodos);
+// => [ { id: 1, text: '...', done: true } ]
+```
+
+Tuex still keeps track of everything happening inside of the getter and of the getter itself.
+
+In the above example, when console.log is executed, Tuex gets notified first that the **getter** `doneTodos` was accessed and that the **value** `num` was accessed after.
+This gives Tuex the semantic context of a getter, which can help to keep track of store in the long run.
+
+So, let's rewrite our first example using the `doneTodos` getter we wrote earlier:
+
+```js
+computed: {
+  doneTodosCount () {
+    return this.$store.doneTodos.length
+  }
+}
+```
+
+It's that simple!
