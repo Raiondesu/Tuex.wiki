@@ -15,3 +15,22 @@ It proves useful mostly for middle-scaled or growing apps, when the `global even
 
 ### ES versions
 Tuex is written in TypeScript, but is also distributed for  commonjs es5, browser es5, es6 & esnext.
+
+## Introduction
+- [Installation](https://github.com/Raiondesu/Tuex/wiki/Installation)
+- [What is Tuex?](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex%3F)
+  - [Differences from Vuex](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex%3F#differences-from-vuex-and-when-to-use-it)
+- [Getting Started](https://github.com/Raiondesu/Tuex/wiki/Getting-Started)
+- [Core Concepts](https://github.com/Raiondesu/Tuex/wiki/Core-Concepts)
+  - [Values (State)](https://github.com/Raiondesu/Tuex/wiki/Values)
+  - [Getters](https://github.com/Raiondesu/Tuex/wiki/Getters)
+  - [Setters (Mutations)](https://github.com/Raiondesu/Tuex/wiki/Setters)
+  - [Methods (Actions)](https://github.com/Raiondesu/Tuex/wiki/Methods)
+  - [Nested Objects (Modules)](https://github.com/Raiondesu/Tuex/wiki/Nested-Objects)
+  - [Store Events](https://github.com/Raiondesu/Tuex/wiki/Nested-Objects)
+- [Application Structure](https://github.com/Raiondesu/Tuex/wiki/Application-Structure)
+- [Plugins](https://github.com/Raiondesu/Tuex/wiki/Plugins)
+- [Strict Mode](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode)
+- [Testing](https://github.com/Raiondesu/Tuex/wiki/Testing)
+- [API Reference](https://github.com/Raiondesu/Tuex/wiki/API)
+- [Roadmap](https://github.com/Raiondesu/Tuex/wiki/Roadmap)
