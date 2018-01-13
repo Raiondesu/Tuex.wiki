@@ -67,7 +67,7 @@ const tuex = new Tuex.Store({
 console.log(tuex.store.doneTodos);
 // => [ { id: 1, text: '...', done: true } ]
 
-// Will only log Values
+// Will only log 'todos', since getter 'doneTodos' is not enumerable
 console.log(Object.keys(tuex.store));
 // => [ 'todos' ]
 ```
