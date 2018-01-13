@@ -47,3 +47,27 @@ computed: {
 ```
 
 It's that simple!
+
+### Enumerable
+
+Getters in Tuex store are not enumerable, which means that to print or access a certain Tuex getter in a store you need to explicitly state so:
+
+```js
+const tuex = new Tuex.Store({
+  todos: [
+    { id: 1, text: '...', done: true },
+    { id: 2, text: '...', done: false }
+  ],
+
+  get doneTodos() {
+    return this.todos.filter(todo => todo.done)
+  }
+})
+
+console.log(tuex.store.doneTodos);
+// => [ { id: 1, text: '...', done: true } ]
+
+// Will only log Values
+console.log(Object.keys(tuex.store));
+// => [ 'todos' ]
+```
