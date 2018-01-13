@@ -58,4 +58,4 @@ You do the pattern. Tuex does the tracking.
 
 You still have the ability to create logging tools and etc. Only in this case you can actually decide what to log and what to track.
 
-Next, we will discuss each core concept in much finer details.
+Next, we will discuss each core concept in much [finer details](https://github.com/Raiondesu/Tuex/wiki/Core-Concepts).
