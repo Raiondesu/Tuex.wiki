@@ -18,6 +18,10 @@ With respect to a typical Flux pattern, Tuex's main difference is that it makes 
 
 ![](https://github.com/Raiondesu/Tuex/raw/master/TuexDiagram.png)
 
+So, it's actaully more like
+
+![](https://github.com/Raiondesu/Tuex/raw/master/RealTuexDiagram.png)
+
 It proves useful mostly for middle-scaled or growing apps or when both Vuex and the `global event bus` feel restricting.
 
 Tuex is a response to a quote of Dan Abramov, the author of Redux:
