@@ -24,7 +24,6 @@ const obj = {
 ```
 
 ## Tuex-Enhanced Values
-
 Tuex does two very useful things to the object's values: makes them reactive and tracks their activity.
 
 It means that whenever the value is accessed or whenever anything is assigned to it, Tuex instantly knows about this.
@@ -43,7 +42,7 @@ tuex.store.num = 10;
 ...
 ```
 
-## Enumerable
+### Enumerable
 
 **Values** in Tuex are the only enumerable properties of store.
 This makes them easy to access separately from getters, setters and methods, i.e.
