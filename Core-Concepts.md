@@ -1,6 +1,7 @@
 We will be learning the core concepts of Tuex in these chapters.
 
-They are very similar to those of Vuex (written in parenthesis):
+Tuex doesn't try to enforce any tuex-specific concepts, and instead relies on the ones of JavaScript itself.
+But still, they are very similar to those of Vuex (written in parenthesis):
 
   - [Values (State)](https://github.com/Raiondesu/Tuex/wiki/Values)
   - [Getters](https://github.com/Raiondesu/Tuex/wiki/Getters)
