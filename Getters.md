@@ -1,4 +1,4 @@
-Sometimes one may need to compute some value based on other store values, for example - filtering an array:
+Sometimes one may need to compute some value based on other store values, for example - filtering a list of todos:
 
 ```js
 computed: {
