@@ -11,7 +11,7 @@ If more than one component needs to make use of this, we have to either duplicat
 
 Tuex allows to define getters in the store. These are like computed properties, but for the store.
 
-# Tuex-Enhanced Getters
+## Tuex-Enhanced Getters
 
 As it was with [values](https://github.com/Raiondesu/Tuex/wiki/Values), getters in Tuex are plain JavaScript getters, that can reference their context as `this`:
 
