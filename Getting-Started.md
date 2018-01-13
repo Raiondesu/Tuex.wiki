@@ -17,7 +17,7 @@ The Vuex-like store behaviour is easily simulated within Tuex with the help of t
 After [installing](https://github.com/Raiondesu/Tuex/wiki/Install) Tuex, let's create a store. It is pretty straightforward - just provide an initial store object or a constructor function:
 
 ```js
-// Make sure to call Vue.use(Tuex) first if using a module system
+// Make sure to call Vue.use(Tuex) first
 
 const tuex = new Tuex.Store({
   num: 0,
