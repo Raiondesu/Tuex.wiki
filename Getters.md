@@ -9,9 +9,11 @@ computed: {
 ```
 If more than one component needs to make use of this, we have to either duplicate the function, or extract it into a shared module and import it in multiple places - both cases are less than ideal.
 
-Tuex allows to define getters (without quotes) in the store. These are like computed properties, but for the store.
+Tuex allows to define getters in the store. These are like computed properties, but for the store.
 
-As it was with [values](https://github.com/Raiondesu/Tuex/wiki/Values), getters in Tuex are plain JavaScript getters, that can reference their context-object as `this`:
+# Tuex-Enhanced Getters
+
+As it was with [values](https://github.com/Raiondesu/Tuex/wiki/Values), getters in Tuex are plain JavaScript getters, that can reference their context as `this`:
 
 ```js
 const tuex = new Tuex.Store({
@@ -31,7 +33,7 @@ console.log(tuex.store.doneTodos);
 
 Tuex still keeps track of everything happening inside of the getter and of the getter itself.
 
-In the above example, when console.log is executed, Tuex gets notified first that the **getter** `doneTodos` was accessed and that the **value** `num` was accessed after.
+In the above example, when console.log is executed, Tuex gets notified that the **getter** `doneTodos` was accessed and that the **value** `num` was accessed right after.
 This gives Tuex the semantic context of a getter, which can help to keep track of store in the long run.
 
 So, let's rewrite our first example using the `doneTodos` getter we wrote earlier:
