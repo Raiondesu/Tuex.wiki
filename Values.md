@@ -62,6 +62,9 @@ console.log(Object.keys(tuex.store));
 for (let key in tuex.store) {
   // Here, key can be only one of 'value' or 'valueToo'
 }
+
+console.log(JSON.stringify(tuex.store));
+// => { "value": 12, "valueToo": "foobar" }
 ```
 
 ## Getting Tuex values into Vue Components
