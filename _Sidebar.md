@@ -1,6 +1,6 @@
 - [Installation](https://github.com/Raiondesu/Tuex/wiki/Installation)
 - [What is Tuex?](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex)
-  - [Differences from Vuex](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex#differences-from-vuex)
+  - [Differences from Vuex](https://github.com/Raiondesu/Tuex/wiki/What-is-Tuex#differences-from-vuex-and-when-to-use-it)
 - [Getting Started](https://github.com/Raiondesu/Tuex/wiki/Getting-Started)
 - [Core Concepts](https://github.com/Raiondesu/Tuex/wiki/Core-Concepts)
   - [Values (State)](https://github.com/Raiondesu/Tuex/wiki/Values)
