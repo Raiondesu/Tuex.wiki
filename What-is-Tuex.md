@@ -5,9 +5,9 @@ It takes heavy inspiration from the Flux pattern (especially Vuex), but has some
 
 ## Differences from Vuex (and when to use it)
 
-Vuex is very restrictive when it comes to data management. Sometimes to such an extent that it forces to write the most of the store code as a redundant mess.
+Vuex is very restrictive when it comes to data management. Sometimes to such an extent that it forces to write the most of the store code as a redundant mess. It happens because vuex forces to change the state only through commits (that can not call other commits) and nothing else. And when the app has a giant state with a little-to-no actions, the amount of commit functions and corresponding action functions with semantically duplicate code breaks all the structure and predictability.
 
-Such a strict approach to a data-management architecture is useful in the case of a very large app to avoid unexpected or unpredictable changes.
+Such a strict approach to a data-management architecture, though, is useful in the case of a very large app to avoid unexpected or unpredictable changes.
 So when it comes to small or medium-scaled apps, there are very few options.
 
 Tuex fills this small-medium-to-pre-large SPAs gap.
