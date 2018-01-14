@@ -30,3 +30,24 @@ You must explicitly install Tuex via Vue.use() before utilizing it:
 ```js
 Vue.use(Tuex);
 ```
+
+## ECMAScript versions & TypeScript
+
+If using ES5 or commonjs, Tuex should be imported as follows:
+```js
+var Tuex = require('Tuex');
+// OR
+var Tuex = require('Tuex/cjs');
+```
+
+ES6+/ES2015+ accepts both default import and precise one:
+```js
+import Tuex from 'tuex';
+// OR
+import Tuex from 'tuex/esm';
+```
+
+TypeSctipt supports types only with default imports:
+```js
+import Tuex from 'tuex';
+```
