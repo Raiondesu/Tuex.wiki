@@ -27,7 +27,7 @@ obj.FullName = 'Evan You';
 
 ## Tuex-Enhanced Setters
 
-As it was with [getters](https://github.com/Raiondesu/Tuex/wiki/Getters) and [values](https://github.com/Raiondesu/Tuex/wiki/Setters), setters in Tuex are plain JS setters, that can reference their context as `this`.
+As it was with [getters](https://github.com/Raiondesu/Tuex/wiki/Getters) and [values](https://github.com/Raiondesu/Tuex/wiki/Values), setters in Tuex are plain JS setters, that can reference their context as `this`.
 
 Similar to getters, Tuex tracks everything that is done inside of the setter:
 
@@ -58,3 +58,30 @@ Tuex uses setters in a much more predictable fashion, as it is much harder for t
 
 ## Property-Merging And Pseudo-Values
 
+In plain JavaScript a getter and a setter that have the same name are combined into a pseudo-property: an object's field that behaves like a normal property, but functions differently under the hood:
+
+
+```js
+const obj = {
+  firstname: 'John',
+  lastname: 'Smith',
+
+  set FullName(value) {
+    const name = value.split(' ');
+    this.firstname = name[0];
+    this.lastname = name[1];
+  }
+  get FullName() {
+    return this.firstname + ' ' + this.lastname;
+  }
+}
+
+console.log(obj.FullName);
+// => John Smith
+
+obj.FullName = 'Evan You';
+// => firstname: 'Evan'
+// => lastname: 'You'
+```
+
+The same is true for Tuex - a pair of a **getter** and a **setter **with the same name behaves like a **value**
