@@ -8,18 +8,21 @@ As the most of Tuex's concepts, [setters](https://developer.mozilla.org/en-US/do
 
 ```js
 const obj = {
-  foo: 'bar',
+  firstname: 'John',
+  lastname: 'Smith',
 
-  set Foo(value) {
-    console.log(this.foo);
-    this.foo = value;
-    console.log(this.foo);
+  set FullName(value) {
+    const name = value.split(' ');
+    this.firstname = name[0];
+    this.lastname = name[1];
+    console.log(this.firstname);
+    console.log(this.lastname);
   }
 }
 
-obj.Foo = 'foo';
-// => 'bar'
-// => 'foo'
+obj.FullName = 'Evan You';
+// => 'Evan'
+// => 'You'
 ```
 
 ## Tuex-Enhanced Setters
@@ -49,4 +52,9 @@ The thing with these handlers is that they MUST be synchronous in order to keep 
 
 And this is the problem for a JS-programmer. This is the pitfall of any JS Flux implementation, because functions in JS, even though synchronous by default, tend to become asynchronous very easily. And it's the final developer's pain to know how to prevent this from happening. This is also the very reason Tuex exists.
 
-Tuex uses setters in a much more predictable fashion, as it MAKES the setters' code to run synchronously, so the developer would never even think about that problem anymore.
+Tuex uses setters in a much more predictable fashion, as it is much harder for the setters' code to run asynchronously, so the developer would never even think about that problem anymore.
+
+> In the future versions it's planned that Tuex will synchronize the setters' code, so this will be even less of a problem.
+
+## Property-Merging And Pseudo-Values
+
