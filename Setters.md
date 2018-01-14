@@ -71,3 +71,5 @@ tuex.commit({
   payload: 10
 });
 ```
+
+This is especially useful when going full-Flux with [strict](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode) mode.
