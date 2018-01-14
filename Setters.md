@@ -50,26 +50,3 @@ The thing with these handlers is that they MUST be synchronous in order to keep 
 And this is the problem for a JS-programmer. This is the pitfall of any JS Flux implementation, because functions in JS, even though synchronous by default, tend to become asynchronous very easily. And it's the final developer's pain to know how to prevent this from happening. This is also the very reason Tuex exists.
 
 Tuex uses setters in a much more predictable fashion, as it MAKES the setters' code to run synchronously, so the developer would never even think about that problem anymore.
-
-## Flux-Compatible
-
-Setters in Tuex are Flux-compatible - there's still a commit function on a generated store object, in case you prefer such an approach:
-
-```js
-const tuex = new Tuex.Store({
-  num: 0,
-  set Num(value) {
-    this.num = value;
-  }
-});
-
-// Both Vuex's commit overloads are supported
-tuex.commit('Num', 10);
-
-tuex.commit({
-  type: 'Num',
-  payload: 10
-});
-```
-
-This is especially useful when going full-Flux with [strict](https://github.com/Raiondesu/Tuex/wiki/Strict-Mode) mode.
