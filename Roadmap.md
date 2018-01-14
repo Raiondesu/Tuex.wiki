@@ -2,6 +2,7 @@
   - Full Wiki Documentation
   - Refactoring
   - Performance gains
+  - Breaking changes
 - 0.5.0
   - More configuration options
   - Code coverage
