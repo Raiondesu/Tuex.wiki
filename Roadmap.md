@@ -2,7 +2,6 @@
   - Full Wiki Documentation
   - Refactoring
   - Performance gains
-  - Partially Vuex-compatible API
 - 0.5.0
   - More configuration options
   - Code coverage
