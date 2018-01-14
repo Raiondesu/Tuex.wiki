@@ -44,7 +44,7 @@ tuex.store.Num = 10;
 
 In this example Tuex knows that the setter `Num` was called with the argument `10` and that it has assigned `10` to `num`.
 
-## Why plain JS setters?
+## "Why plain JS setters?"
 I hear you say.
 
 Well, most Flux implementations (including Vuex) use **functions** to call "mutation handlers" (which are also **functions**).
