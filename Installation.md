@@ -47,7 +47,7 @@ import Tuex from 'tuex';
 import Tuex from 'tuex/esm';
 ```
 
-TypeSctipt supports types only with default imports:
+TypeScript supports types only with default imports:
 ```js
 import Tuex from 'tuex';
 ```
