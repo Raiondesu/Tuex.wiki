@@ -56,13 +56,27 @@ Tuex uses setters in a much more predictable fashion, as it is much harder for t
 
 > In the future versions it's planned that Tuex will synchronize the setters' code, so this will be even less of a problem.
 
+### Common misconception
+
+This is a common thought within the JavaScript community, that setters are wrong and should not be used anywhere. And except the fact that the JS community likes to just ban valid language features quite often, there's still a reason to this.
+
+The thing with setters is that in case of misspelling their names
+
+`obj.FulName = 'Mike Johnson'`,
+
+the JavaSvript interpreter will just add the misspelled property (`FulName`) to the original object without any exceptions or warnings.
+
+Tuex has a protection from such a case, as the store object is sealed and can be rewritten only through the `replaceStore` function.
+
 ## Property-Merging And Pseudo-Values
 
-In plain JavaScript a getter and a setter that have the same name are combined into a pseudo-property: an object's field that behaves like a normal property, but functions differently under the hood:
+In plain JavaScript a getter and a setter that have the same name are combined into a pseudo-property: an object's field that behaves like a normal property, but functions differently under the hood.
+
+The same is true for Tuex - a pair of a **getter** and a **setter** with the same name behaves like a [**value**](https://github.com/Raiondesu/Tuex/wiki/Values):
 
 
 ```js
-const obj = {
+const tuex = new Tuex.Store({
   firstname: 'John',
   lastname: 'Smith',
 
@@ -74,14 +88,35 @@ const obj = {
   get FullName() {
     return this.firstname + ' ' + this.lastname;
   }
-}
+})
 
-console.log(obj.FullName);
+console.log(tuex.store.FullName);
 // => John Smith
 
-obj.FullName = 'Evan You';
+tuex.store.FullName = 'Evan You';
 // => firstname: 'Evan'
 // => lastname: 'You'
 ```
+This also means that the before-mentioned pair becomes enumerable:
 
-The same is true for Tuex - a pair of a **getter** and a **setter **with the same name behaves like a **value**
+```js
+JSON.stringify(tuex.store);
+// => { "firstname": "Evan", "lastname": "You", "FullName": "Evan You" }
+```
+
+Such an approach also allows to make enumerable getters just by adding an empty setter with the same name to the store:
+```js
+const tuex = new Tuex.Store({
+  firstname: 'John',
+  lastname: 'Smith',
+
+  set FullName(value) {}
+  get FullName() {
+    return this.firstname + ' ' + this.lastname;
+  }
+})
+
+// Getter 'FullName' is now enumerable without adding unwanted functionality:
+Object.keys(tuex.store);
+// => [ 'firstname', 'lastname', 'FullName' ]
+```
