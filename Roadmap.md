@@ -6,6 +6,7 @@
 - 0.5.0
   - More configuration options
   - Code coverage
+  - Fully Vuex-compatible API (to some extent)
 - 0.6.0
   - Component binding helpers
 
